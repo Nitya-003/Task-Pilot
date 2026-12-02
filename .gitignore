@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Environment & Database
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Sandbox workspace used for local file automation testing
+sandbox_workspace/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
